@@ -157,7 +157,6 @@ java -cp "dist\algodat-lib.jar;examples" MainGraph
 
 ## Dokumentasi & Laporan
 
-- [Laporan Teknis (`docs/Technical_Report.md`)](docs/Technical_Report.md) — Arsitektur ADT, diagram Mermaid, analisis kompleksitas Big-O, hasil unit test, evaluasi benchmark asli, dan bukti eksekusi.
 - [Laporan Teknis PDF (`docs/Technical_Report.pdf`)](docs/Technical_Report.pdf) — *Placeholder: unggah versi PDF laporan teknis ke folder `docs/` jika sudah siap.*
 - [Referensi API (`docs/API_Documentation.md`)](docs/API_Documentation.md) — Deskripsi class/interface, signature method, kompleksitas, dan contoh penggunaan seluruh 7 package.
 - [Javadoc HTML (`docs/javadoc/index.html`)](docs/javadoc/index.html) — Dokumentasi API interaktif yang dihasilkan otomatis dari komentar Javadoc.
