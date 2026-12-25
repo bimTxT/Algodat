@@ -1,0 +1,6 @@
+*.class
+bin/
+dist/
+out/
+.vscode/
+semua_kode.txt
